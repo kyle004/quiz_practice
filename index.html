@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Funds Week 1–5 Practice Test</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f5f7fb;
+      margin: 0;
+      padding: 20px;
+      color: #111827;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #6b7280;
+      font-size: 0.95rem;
+    }
+    .quiz-container {
+      max-width: 1000px;
+      margin: 0 auto 40px;
+      background: #ffffff;
+      padding: 20px 20px 25px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+    }
+    .question {
+      padding: 16px 16px 14px;
+      margin-bottom: 14px;
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+      background: #f9fafb;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .question h3 {
+      margin: 0 0 8px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #111827;
+    }
+    .options {
+      margin-left: 4px;
+      display: grid;
+      gap: 4px;
+    }
+    label {
+      display: block;
+      padding: 6px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.15s, box-shadow 0.15s, transform 0.05s;
+      border: 1px solid transparent;
+      font-size: 0.92rem;
+      -webkit-tap-highlight-color: transparent;
+    }
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-right: 6px;
+      transform: translateY(1px);
+    }
+    label:hover {
+      background: #eef2ff;
+      box-shadow: 0 2px 6px rgba(79,70,229,0.10);
+      transform: translateY(-1px);
+    }
+    .question.correct {
+      border-color: #22c55e;
+      background: #f0fdf4;
+    }
+    .question.incorrect {
+      border-color: #ef4444;
+      background: #fef2f2;
+    }
+    .feedback {
+      margin-top: 4px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .feedback.correct {
+      color: #16a34a;
+    }
+    .feedback.incorrect {
+      color: #dc2626;
+    }
+    .controls {
+      text-align: center;
+      margin: 10px 0 18px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    button {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 500;
+      box-shadow: 0 4px 14px rgba(15,23,42,0.18);
+      background: #e5e7eb;
+      color: #111827;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.12s;
+      -webkit-tap-highlight-color: transparent;
+    }
+    button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(148,163,253,0.35);
+    }
+  </style>
+</head>
+<body>
+  <h1>Funds Week 1–5 Practice Test</h1>
+  <div class="subtitle">
+    Tap an answer to get instant feedback. Use <strong>Shuffle Questions</strong> for a new order.
+  </div>
+
+  <div class="quiz-container">
+    <div class="controls">
+      <button id="shuffleQuiz" type="button">Shuffle Questions</button>
+      <button id="resetQuiz" type="button">Reset Quiz</button>
+    </div>
+
+    <div id="questionsWrapper">
+
+      <!-- Q1 -->
+      <div class="question" data-type="single" data-correct="A">
+        <h3>1. A nurse is discussing a client&#39;s needs at an interdisciplinary team conference. The client had a stroke and requires inpatient rehabilitation incorporated into their plan of care. Which of the following nursing competencies is the nurse demonstrating?</h3>
+        <div class="options">
+          <label><input type="radio" name="q1" value="A">Collaborator</label>
+          <label><input type="radio" name="q1" value="B">Case manager</label>
+          <label><input type="radio" name="q1" value="C">Nurse manager</label>
+          <label><input type="radio" name="q1" value="D">Advocate</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="question" data-type="single" data-correct="C">
+        <h3>2. A nurse is assessing a client who has a heart rate of 56/min. Which of the following findings should the nurse expect?</h3>
+        <div class="options">
+          <label><input type="radio" name="q2" value="A">Hypoglycemia</label>
+          <label><input type="radio" name="q2" value="B">History of cigarette smoking</label>
+          <label><input type="radio" name="q2" value="C">Report of dizziness</label>
+          <label><input type="radio" name="q2" value="D">Temperature of 39&#176;C (102.2&#176;F)</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="question" data-type="single" data-correct="D">
+        <h3>3. A nurse is assessing a client for orthostatic hypotension. Which of the following actions should the nurse take first?</h3>
+        <div class="options">
+          <label><input type="radio" name="q3" value="A">Place the client in a sitting position.</label>
+          <label><input type="radio" name="q3" value="B">Determine blood pressure 1 min after each position change.</label>
+          <label><input type="radio" name="q3" value="C">Assist the client into a standing position.</label>
+          <label><input type="radio" name="q3" value="D">Check the blood pressure with the client in a supine position.</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="question" data-type="single" data-correct="B">
+        <h3>4. A nurse looks up information in a client&#39;s medical record but is not involved in the care of the client. The nurse is violating which of the following standards of professional performance?</h3>
+        <div class="options">
+          <label><input type="radio" name="q4" value="A">Collaboration</label>
+          <label><input type="radio" name="q4" value="B">Code of ethics</label>
+          <label><input type="radio" name="q4" value="C">Evidence-based practice</label>
+          <label><input type="radio" name="q4" value="D">Quality of practice</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="question" data-type="single" data-correct="A">
+        <h3>5. A nurse is reviewing laboratory values for a client. Which of the following findings indicates the presence of an infection?</h3>
+        <div class="options">
+          <label><input type="radio" name="q5" value="A">WBC count 22,000/mm&#179;</label>
+          <label><input type="radio" name="q5" value="B">Creatine kinase 75 units/L</label>
+          <label><input type="radio" name="q5" value="C">Hgb 15 g/dL</label>
+          <label><input type="radio" name="q5" value="D">Platelet count 200,000/mm&#179;</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q6 -->
+      <div class="question" data-type="single" data-correct="D">
+        <h3>6. A nurse is caring for a client who has a new diagnosis of <em>Clostridium difficile</em> and is placed on contact precautions. Which of the following actions should the nurse take?</h3>
+        <div class="options">
+          <label><input type="radio" name="q6" value="A">Shake bed linens before placing them in a linen bag.</label>
+          <label><input type="radio" name="q6" value="B">Use an electronic thermometer to measure temperature.</label>
+          <label><input type="radio" name="q6" value="C">Remove the protective gown before removing gloves.</label>
+          <label><input type="radio" name="q6" value="D">Remove the protective gown before leaving the client&#39;s room.</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q7 -->
+      <div class="question" data-type="single" data-correct="C">
+        <h3>7. A nurse is caring for a client who is scheduled for an elective surgery. The client informs the nurse that they no longer wish to proceed with the surgery. Which of the following ethical principles should the nurse uphold?</h3>
+        <div class="options">
+          <label><input type="radio" name="q7" value="A">Justice</label>
+          <label><input type="radio" name="q7" value="B">Veracity</label>
+          <label><input type="radio" name="q7" value="C">Autonomy</label>
+          <label><input type="radio" name="q7" value="D">Fidelity</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q8 -->
+      <div class="question" data-type="single" data-correct="D">
+        <h3>8. A newly licensed nurse requests more information about social justice. Which of the following statements should the nurse make?</h3>
+        <div class="options">
+          <label><input type="radio" name="q8" value="A">“It is our duty to ensure that all clients are able to receive their medications.”</label>
+          <label><input type="radio" name="q8" value="B">“You must report concerns that could be harmful to the client.”</label>
+          <label><input type="radio" name="q8" value="C">“You must allow all clients to make their own decisions about their health care.”</label>
+          <label><input type="radio" name="q8" value="D">“You must treat all clients fairly regardless of any personal bias.”</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q9 -->
+      <div class="question" data-type="single" data-correct="C">
+        <h3>9. A nurse is instructing a newly licensed nurse about the scope and standards of nursing practice. Which of the following describes standards of practice?</h3>
+        <div class="options">
+          <label><input type="radio" name="q9" value="A">Lists a set of skills that all nurses should be competent in performing.</label>
+          <label><input type="radio" name="q9" value="B">Outlines responsibilities that every nurse is expected to provide regardless of their role.</label>
+          <label><input type="radio" name="q9" value="C">Specifies the competent level of behavior when providing client care.</label>
+          <label><input type="radio" name="q9" value="D">Provides competencies for nurses to achieve before licensure.</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q10 -->
+      <div class="question" data-type="single" data-correct="D">
+        <h3>10. Before leaving a client’s room, the nurse ensures the bed is locked and the call light is within reach. Which competency is being demonstrated?</h3>
+        <div class="options">
+          <label><input type="radio" name="q10" value="A">Patient-centered care</label>
+          <label><input type="radio" name="q10" value="B">Quality improvement</label>
+          <label><input type="radio" name="q10" value="C">Teamwork and collaboration</label>
+          <label><input type="radio" name="q10" value="D">Safety</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q11 -->
+      <div class="question" data-type="single" data-correct="C">
+        <h3>11. A nurse is teaching about professionalism. Which of the following demonstrates unprofessional behavior by a nurse?</h3>
+        <div class="options">
+          <label><input type="radio" name="q11" value="A">Witnessing a client consent for a surgical procedure</label>
+          <label><input type="radio" name="q11" value="B">Confirming that a client appears competent to consent</label>
+          <label><input type="radio" name="q11" value="C">Explaining the steps of a surgical procedure to a client</label>
+          <label><input type="radio" name="q11" value="D">Verifying that a client voluntarily gave consent</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q12 -->
+      <div class="question" data-type="single" data-correct="B">
+        <h3>12. A nurse is teaching a class on professionalism. Which of the following is an example of responsibility?</h3>
+        <div class="options">
+          <label><input type="radio" name="q12" value="A">Contacting a social worker for financial assistance</label>
+          <label><input type="radio" name="q12" value="B">Performing hand hygiene before caring for a client</label>
+          <label><input type="radio" name="q12" value="C">Speaking to a provider on behalf of a client</label>
+          <label><input type="radio" name="q12" value="D">Supporting a client’s decision to discontinue a treatment</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q13 -->
+      <div class="question" data-type="single" data-correct="B">
+        <h3>13. A charge nurse is providing an in-service on documentation with a group of staff nurses. Which of the following should the nurse include as a component of an electronic health record?</h3>
+        <div class="options">
+          <label><input type="radio" name="q13" value="A">Billing payments</label>
+          <label><input type="radio" name="q13" value="B">Demographic data</label>
+          <label><input type="radio" name="q13" value="C">Driver’s license</label>
+          <label><input type="radio" name="q13" value="D">Facility policies</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q14 -->
+      <div class="question" data-type="single" data-correct="C">
+        <h3>14. A nurse is providing teaching to a newly licensed nurse about the purpose of documentation in the client’s health record. Which of the following information should the nurse include?</h3>
+        <div class="options">
+          <label><input type="radio" name="q14" value="A">Grants billing to review client care provided</label>
+          <label><input type="radio" name="q14" value="B">Allows nurses to document for other nurses</label>
+          <label><input type="radio" name="q14" value="C">Allows health care team members to document client care</label>
+          <label><input type="radio" name="q14" value="D">Authorizes providers to co-sign on nurses’ notes</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q15 -->
+      <div class="question" data-type="single" data-correct="C">
+        <h3>15. A nurse is providing teaching with a nursing colleague about sentinel events. Which of the following statements by the nursing colleague indicates an understanding?</h3>
+        <div class="options">
+          <label><input type="radio" name="q15" value="A">“An example of a sentinel event is documenting timely medication administration in the client’s electronic health record.”</label>
+          <label><input type="radio" name="q15" value="B">“An example of a sentinel event is administering client medications 30 minutes late.”</label>
+          <label><input type="radio" name="q15" value="C">“An example of a sentinel event is administering incompatible blood products to a client.”</label>
+          <label><input type="radio" name="q15" value="D">“An example of a sentinel event is administering a prescribed sedative to a client for insomnia.”</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q16 -->
+      <div class="question" data-type="single" data-correct="C">
+        <h3>16. A newly hired nurse is preparing to remove a client’s IV catheter. Which of the following actions should the nurse take?</h3>
+        <div class="options">
+          <label><input type="radio" name="q16" value="A">Research how to remove an IV catheter on the internet.</label>
+          <label><input type="radio" name="q16" value="B">Find an article in a nursing journal on IV catheter removal.</label>
+          <label><input type="radio" name="q16" value="C">Review the facility’s policies and procedures manual about removing IV catheters.</label>
+          <label><input type="radio" name="q16" value="D">Ask an assistive personnel (AP) to verbalize the steps.</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q17 (Multi) -->
+      <div class="question" data-type="multi" data-correct="A,B,C">
+        <h3>17. A nurse is reviewing communication styles. Which of the following characteristics should the nurse identify as being exhibited by an aggressive communicator? (Select all that apply.)</h3>
+        <div class="options">
+          <label><input type="checkbox" name="q17" value="A">Frequently interrupt others during conversation</label>
+          <label><input type="checkbox" name="q17" value="B">Are often controlling during conversation</label>
+          <label><input type="checkbox" name="q17" value="C">Tend to blame others for misunderstandings</label>
+          <label><input type="checkbox" name="q17" value="D">Seek to avoid expressing personal opinions</label>
+          <label><input type="checkbox" name="q17" value="E">Advocate for their rights as well as the rights of others</label>
+          <label><input type="checkbox" name="q17" value="F">Are often anxious about how their message will be received</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q18 (Multi) -->
+      <div class="question" data-type="multi" data-correct="A,B,C,D">
+        <h3>18. A nurse is reinforcing teaching with a client who has low health literacy. Which of the following actions should the nurse take? (Select all that apply.)</h3>
+        <div class="options">
+          <label><input type="checkbox" name="q18" value="A">Encourage questions</label>
+          <label><input type="checkbox" name="q18" value="B">Speak slowly</label>
+          <label><input type="checkbox" name="q18" value="C">Provide written materials</label>
+          <label><input type="checkbox" name="q18" value="D">Use the teach-back method</label>
+          <label><input type="checkbox" name="q18" value="E">Use medical terminology</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q19 -->
+      <div class="question" data-type="single" data-correct="C">
+        <h3>19. A nurse is performing discharge teaching with a client who has a wound that requires home health care. Which of the following team members should the nurse contact for consultation?</h3>
+        <div class="options">
+          <label><input type="radio" name="q19" value="A">Dietitian</label>
+          <label><input type="radio" name="q19" value="B">Occupational therapist</label>
+          <label><input type="radio" name="q19" value="C">Social worker</label>
+          <label><input type="radio" name="q19" value="D">Respiratory therapist</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q20 -->
+      <div class="question" data-type="single" data-correct="B">
+        <h3>20. A nurse is discussing the process of evidence-based practice (EBP) with a newly licensed nurse. Which of the following statements by the newly licensed nurse indicates an understanding of the process?</h3>
+        <div class="options">
+          <label><input type="radio" name="q20" value="A">“Reliance on personal experiences is important to the process of EBP.”</label>
+          <label><input type="radio" name="q20" value="B">“Identifying the problem is the first step of the EBP process.”</label>
+          <label><input type="radio" name="q20" value="C">“There are four steps in the process of EBP.”</label>
+          <label><input type="radio" name="q20" value="D">“Reviewing the effectiveness of the findings is the last step of the EBP process.”</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q21 -->
+      <div class="question" data-type="single" data-correct="A">
+        <h3>21. A nurse is teaching a class about incident reports. The nurse should include that which of the following situations requires completion of an incident report?</h3>
+        <div class="options">
+          <label><input type="radio" name="q21" value="A">A client falls getting out of bed.</label>
+          <label><input type="radio" name="q21" value="B">A client accidentally pulls out their nasogastric tube.</label>
+          <label><input type="radio" name="q21" value="C">A client refuses to receive a prescribed treatment.</label>
+          <label><input type="radio" name="q21" value="D">A client is administered an iron supplement 1 hr after the scheduled time.</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q22 -->
+      <div class="question" data-type="single" data-correct="C">
+        <h3>22. A nurse is admitting a new client. Which of the following steps of the nursing process is the nurse performing when formulating goals for a positive outcome?</h3>
+        <div class="options">
+          <label><input type="radio" name="q22" value="A">Implementation</label>
+          <label><input type="radio" name="q22" value="B">Evaluation</label>
+          <label><input type="radio" name="q22" value="C">Planning</label>
+          <label><input type="radio" name="q22" value="D">Assessment</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q23 -->
+      <div class="question" data-type="single" data-correct="A">
+        <h3>23. A nurse is teaching a class about the steps of critical thinking. The nurse should include that interpreting data is included in which of the following steps?</h3>
+        <div class="options">
+          <label><input type="radio" name="q23" value="A">Analysis</label>
+          <label><input type="radio" name="q23" value="B">Questioning</label>
+          <label><input type="radio" name="q23" value="C">Creativity</label>
+          <label><input type="radio" name="q23" value="D">Intuition</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q24 -->
+      <div class="question" data-type="single" data-correct="C">
+        <h3>24. A nurse is receiving report on a group of clients. Using the ABCDE priority framework, which of the following clients should the nurse see first?</h3>
+        <div class="options">
+          <label><input type="radio" name="q24" value="A">A client who has early dementia and awoke confused to their location this morning</label>
+          <label><input type="radio" name="q24" value="B">A client who is scheduled for discharge and has a temperature of 38.4&#176;C (101.1&#176;F) this morning</label>
+          <label><input type="radio" name="q24" value="C">A client who has pneumonia and has developed wheezing</label>
+          <label><input type="radio" name="q24" value="D">A client who is postoperative and has a urine output of 50 mL for the past 3 hr</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+      <!-- Q25 -->
+      <div class="question" data-type="single" data-correct="A">
+        <h3>25. A nurse on a medical unit is reviewing the laboratory reports for a client. Which of the following laboratory values is the priority to report to the provider?</h3>
+        <div class="options">
+          <label><input type="radio" name="q25" value="A">Potassium level 2.8 mEq/L</label>
+          <label><input type="radio" name="q25" value="B">BUN 9.5 mg/dL</label>
+          <label><input type="radio" name="q25" value="C">Creatinine 0.4 mg/dL</label>
+          <label><input type="radio" name="q25" value="D">Sodium 135 mEq/L</label>
+        </div>
+        <div class="feedback"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    function getCorrectText(questionEl, correctValues) {
+      var labels = questionEl.querySelectorAll("label");
+      var texts = [];
+      for (var i = 0; i < labels.length; i++) {
+        var input = labels[i].querySelector("input");
+        if (input && correctValues.indexOf(input.value) !== -1) {
+          texts.push(labels[i].textContent.trim());
+        }
+      }
+      return texts.join("; ");
+    }
+
+    function gradeQuestion(questionEl) {
+      var type = questionEl.getAttribute("data-type");
+      var correctValues = questionEl.getAttribute("data-correct").split(",");
+      for (var i = 0; i < correctValues.length; i++) {
+        correctValues[i] = correctValues[i].trim();
+      }
+      var feedback = questionEl.querySelector(".feedback");
+
+      questionEl.classList.remove("correct");
+      questionEl.classList.remove("incorrect");
+      feedback.textContent = "";
+      feedback.classList.remove("correct");
+      feedback.classList.remove("incorrect");
+
+      var isCorrect = false;
+
+      if (type === "single") {
+        var selected = questionEl.querySelector("input[type='radio']:checked");
+        if (!selected) return;
+        if (correctValues.indexOf(selected.value) !== -1) {
+          isCorrect = true;
+        }
+      } else if (type === "multi") {
+        var checkboxes = questionEl.querySelectorAll("input[type='checkbox']");
+        var chosen = [];
+        for (var j = 0; j < checkboxes.length; j++) {
+          if (checkboxes[j].checked) {
+            chosen.push(checkboxes[j].value);
+          }
+        }
+        if (chosen.length === 0) return;
+        if (chosen.length === correctValues.length) {
+          var allMatch = true;
+          for (var k = 0; k < chosen.length; k++) {
+            if (correctValues.indexOf(chosen[k]) === -1) {
+              allMatch = false;
+              break;
+            }
+          }
+          if (allMatch) {
+            isCorrect = true;
+          }
+        }
+      }
+
+      var correctText = getCorrectText(questionEl, correctValues);
+
+      if (isCorrect) {
+        questionEl.classList.add("correct");
+        feedback.textContent = "Correct ✔";
+        feedback.classList.add("correct");
+      } else {
+        questionEl.classList.add("incorrect");
+        feedback.textContent = "Incorrect ✘  |  Correct answer: " + correctText;
+        feedback.classList.add("incorrect");
+      }
+    }
+
+    function attachInputListeners() {
+      var inputs = document.querySelectorAll(".question input[type='radio'], .question input[type='checkbox']");
+      for (var i = 0; i < inputs.length; i++) {
+        (function(input) {
+          function handler() {
+            var parent = input.closest ? input.closest(".question") : findQuestionParent(input);
+            if (parent) {
+              gradeQuestion(parent);
+            }
+          }
+          input.addEventListener("change", handler, false);
+          input.addEventListener("click", handler, false);
+          input.addEventListener("touchend", handler, false);
+        })(inputs[i]);
+      }
+    }
+
+    function findQuestionParent(el) {
+      while (el && el !== document.body) {
+        if (el.classList && el.classList.contains("question")) return el;
+        el = el.parentNode;
+      }
+      return null;
+    }
+
+    function resetQuiz() {
+      var questions = document.querySelectorAll(".question");
+      for (var i = 0; i < questions.length; i++) {
+        questions[i].classList.remove("correct");
+        questions[i].classList.remove("incorrect");
+        var fb = questions[i].querySelector(".feedback");
+        fb.textContent = "";
+        fb.classList.remove("correct");
+        fb.classList.remove("incorrect");
+        var inputs = questions[i].querySelectorAll("input[type='radio'], input[type='checkbox']");
+        for (var j = 0; j < inputs.length; j++) {
+          inputs[j].checked = false;
+        }
+      }
+    }
+
+    function shuffleQuestions() {
+      var wrapper = document.getElementById("questionsWrapper");
+      var questions = Array.prototype.slice.call(wrapper.querySelectorAll(".question"));
+      for (var i = questions.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var temp = questions[i];
+        questions[i] = questions[j];
+        questions[j] = temp;
+      }
+      for (var k = 0; k < questions.length; k++) {
+        wrapper.appendChild(questions[k]);
+      }
+    }
+
+    document.getElementById("resetQuiz").addEventListener("click", function() {
+      resetQuiz();
+    });
+
+    document.getElementById("shuffleQuiz").addEventListener("click", function() {
+      resetQuiz();
+      shuffleQuestions();
+    });
+
+    // Initial setup
+    shuffleQuestions();      // randomize on load
+    attachInputListeners();  // attach listeners after DOM is ready
+  </script>
+</body>
+</html>
